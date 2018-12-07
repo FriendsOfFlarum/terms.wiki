@@ -9,7 +9,8 @@ The following fields are available in the export:
 - `id`: User ID
 - `email`: User user email
 - `username`: Current user username
-- `join_time`: Time the user was registered
+- `display_name`: Current user display name, if that feature was enabled by an extension
+- `joined_at`: Time the user was registered (use `join_time` on Flarum beta 7)
 - `accepted_at`: Last time the user accepted this policy
 
 You can use an optional `include` parameter to choose which values are returned with the export. By default only `email`, `join_time` and `accepted_at` are returned. If `include` is sent, only values included in it will be returned.
