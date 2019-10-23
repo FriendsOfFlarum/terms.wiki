@@ -1,4 +1,6 @@
-For each policy you create, you can export all the data by visiting `<your forum url>/api/flagrow/terms/policies/<policy id>/export.<format>`.
+> Note: if you are still using the Flagrow version (<0.4.0), replace `/fof/` with `/flagrow/` in the API urls.
+
+For each policy you create, you can export all the data by visiting `<your forum url>/api/fof/terms/policies/<policy id>/export.<format>`.
 
 The complete url can be copied from the "Export url" field when editing a policy.
 
@@ -15,9 +17,9 @@ The following fields are available in the export:
 
 You can use an optional `include` parameter to choose which values are returned with the export. By default only `email`, `joined_at` and `accepted_at` are returned. If `include` is sent, only values included in it will be returned.
 
-Use commas to separate the fields in the `include` parameter. Example: `/api/flagrow/terms/policies/1/export.json?include=email,username,accepted_at`.
+Use commas to separate the fields in the `include` parameter. Example: `/api/fof/terms/policies/1/export.json?include=email,username,accepted_at`.
 
-If you don't want the header line with the CSV export, you can add a `no-csv-header` parameter to the query. Example: `/api/flagrow/terms/policies/1/export.csv?no-csv-headers=1`
+If you don't want the header line with the CSV export, you can add a `no-csv-header` parameter to the query. Example: `/api/fof/terms/policies/1/export.csv?no-csv-headers=1`
 
 ## Permissions
 
